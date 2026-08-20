@@ -53,7 +53,7 @@ We do **not** use any collected data to train machine learning or AI models, and
 
 ## 6. Contact
 
-For questions about this Privacy Policy, or to request data deletion, contact: **[INSERT YOUR CONTACT — e.g. Discord username, email, or a support server invite link]**
+For questions about this Privacy Policy, or to request data deletion, contact: **biton40401807@gmail.com**
 
 ## 7. Changes to This Policy
 
